@@ -17,7 +17,7 @@ X-Api-Key: ...
    "Category": "Test_3",
    "Title": "test",
    "Description": "test dec",
-   "ImageUrl": "test.jpg"
+   "ImageUrl": "https://test_20.jpg"
 }
 
 ### Delete news by ID
@@ -34,5 +34,5 @@ X-Api-Key: ...
    "Category": "Test_6",
    "Title": "test_20",
    "Description": "test dec_20",
-   "ImageUrl": "test_20.jpg"
+   "ImageUrl": "https://test_20.jpg"
 }
