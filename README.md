@@ -28,3 +28,4 @@ A RESTful Web API built with **ASP.NET Core** and **PostgreSQL** for managing an
 2. Apply database migrations to create the schema:
    ```bash
    dotnet ef database update
+3. Run the project and open `/scalar/v1` in your browser to test the endpoints.
