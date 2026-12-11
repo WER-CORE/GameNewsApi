@@ -24,7 +24,7 @@ A RESTful Web API built with **ASP.NET Core** and **PostgreSQL** for managing an
 | `DELETE` | `/api/news/{id}` | `X-Api-Key` Header | Delete an article by ID |
 
 ## Getting Started
-1. Clone the repository and configure your PostgreSQL connection string and `ApiKey` via `dotnet user-secrets` (or `appsettings.Development.json`).
+1. Clone the repository and configure your PostgreSQL connection string and `ApiKey` via `dotnet user-secrets` (or `appsettings.json`).
 2. Apply database migrations to create the schema:
    ```bash
    dotnet ef database update
