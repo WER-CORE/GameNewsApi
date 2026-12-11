@@ -20,7 +20,7 @@ X-Api-Key: ...
    "ImageUrl": "test.jpg"
 }
 
-### Delete news without API key
+### Delete news by ID
 DELETE {{FrogsApi.Net_HostAddress}}/api/news/1
 Content-Type: application/json
 X-Api-Key: ...
