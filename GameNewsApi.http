@@ -1,14 +1,14 @@
 @FrogsApi.Net_HostAddress = http://localhost:5245
 
-### Отримання всього списку
+### Get all news
 GET {{FrogsApi.Net_HostAddress}}/api/news
 Accept: application/json
 
-### Отримання за назвою Bedwars
-GET {{FrogsApi.Net_HostAddress}}/api/news?server=Bedwars
+### Filter news by Bedwars
+GET {{FrogsApi.Net_HostAddress}}/api/news?category=Bedwars
 Accept: application/json
 
-### Створення нової новини
+### Create a new news item
 POST {{FrogsApi.Net_HostAddress}}/api/news
 Content-Type: application/json
 X-Api-Key: ...
@@ -20,12 +20,12 @@ X-Api-Key: ...
    "ImageUrl": "test.jpg"
 }
 
-### Видалення новини без api
+### Delete news without API key
 DELETE {{FrogsApi.Net_HostAddress}}/api/news/1
 Content-Type: application/json
 X-Api-Key: ...
 
-### Оновлення новини за id
+### Update news by ID
 PUT {{FrogsApi.Net_HostAddress}}/api/news/1
 Content-Type: application/json
 X-Api-Key: ...
